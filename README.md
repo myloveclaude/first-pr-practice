@@ -4,7 +4,7 @@ This is a small practice repository for learning the GitHub pull request workflo
 
 ## What is this?
 
-A tiny script that greets the user form the command line.
+A tiny script that greets the user from the command line.
 
 ## Usage
 
